@@ -2,7 +2,7 @@
 
 <!-- Language switch -->
 <p>
-  📚 <a href="Accueil">🇫🇷 Read in French</a> | <a href="/..">🇬🇧 Read in English</a>
+  📚 <a href="Accueil">🇫🇷 Read in French</a> | <a href="https://github.com/theoplzr/EasySave/wiki">🇬🇧 Read in English</a>
 </p>
 
 <h1>EasySave 3.0 - Wiki</h1>
