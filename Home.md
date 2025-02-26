@@ -1,6 +1,6 @@
 <html><head></head><body><h1>EasySave 3.0 - Wiki</h1>
 <h2>📖 Introduction</h2>
-<p>EasySave 3.0 est une application avancée de sauvegarde développée par ProSoft, permettant des sauvegardes en parallèle, la gestion de fichiers prioritaires, et une interface déportée pour le suivi des opérations en temps réel.</p>
+<p>EasySave 3.0 est une application avancée de sauvegarde, permettant des sauvegardes en parallèle, la gestion de fichiers prioritaires, et une interface déportée pour le suivi des opérations en temps réel.</p>
 <hr>
 <h2>🛠️ Fonctionnalités Principales</h2>
 <h3>✅ Sauvegarde en Parallèle</h3>
