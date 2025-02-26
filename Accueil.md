@@ -5,109 +5,94 @@
   📚 <a href="https://github.com/theoplzr/EasySave/wiki/Accueil">🇫🇷 Read in French</a> | <a href="https://github.com/theoplzr/EasySave/wiki">🇬🇧 Read in English</a>
 </p>
 
-<h1>EasySave 3.0 - Wiki</h1>
-
+<html><head></head><body><h1>EasySave 3.0 - Wiki</h1>
 <h2>📖 Introduction</h2>
-<p>EasySave 3.0 is an advanced backup application that allows parallel backups, priority file management, and a remote interface for real-time monitoring of operations.</p>
+<p>EasySave 3.0 est une application avancée de sauvegarde, permettant des sauvegardes en parallèle, la gestion de fichiers prioritaires, et une interface déportée pour le suivi des opérations en temps réel.</p>
 <hr>
-
-<h2>🛠️ Main Features</h2>
-
-<h3>✅ Parallel Backup</h3>
+<h2>🛠️ Fonctionnalités Principales</h2>
+<h3>✅ Sauvegarde en Parallèle</h3>
 <ul>
-<li>Allows multiple backup tasks to be executed simultaneously.</li>
-<li>Optimizes performance through intelligent resource management.</li>
+<li>Permet d’exécuter plusieurs tâches de sauvegarde simultanément.</li>
+<li>Optimisation des performances par gestion intelligente des ressources.</li>
 </ul>
-
-<h3>🔐 Priority File Management</h3>
+<h3>🔐 Gestion des Fichiers Prioritaires</h3>
 <ul>
-<li>Ensures that user-defined priority files are processed first.</li>
-<li>Blocks non-priority backups as long as priority files are pending.</li>
+<li>Assure que les fichiers prioritaires définis par l'utilisateur sont traités en premier.</li>
+<li>Bloque les sauvegardes des fichiers non prioritaires tant qu’il reste des fichiers prioritaires en attente.</li>
 </ul>
-
-<h3>📏 Large File Restrictions</h3>
+<h3>📏 Restriction des Fichiers Volumineux</h3>
 <ul>
-<li>Prevents simultaneous backups of files exceeding a defined size to avoid bandwidth saturation.</li>
-<li>Allows configuring this limit in the application settings.</li>
+<li>Interdiction de sauvegarder simultanément des fichiers au-delà d’une taille définie pour ne pas saturer la bande passante.</li>
+<li>Possibilité de paramétrer cette limite dans les réglages de l’application.</li>
 </ul>
-
-<h3>🖥️ Graphical Interface & Remote Console</h3>
+<h3>🖥️ Interface Graphique &amp; Console Déportée</h3>
 <ul>
-<li>Intuitive user interface based on <strong>Avalonia</strong>.</li>
-<li>Remote console to monitor and manage backups via <strong>Sockets</strong>.</li>
+<li>Interface utilisateur intuitive basée sur <strong>Avalonia</strong>.</li>
+<li>Console déportée pour suivre et gérer les sauvegardes à distance via <strong>Sockets</strong>.</li>
 </ul>
-
-<h3>📊 Network Monitoring and Management <em>(Optional)</em></h3>
+<h3>📊 Surveillance et Gestion du Réseau <em>(Optionnel)</em></h3>
 <ul>
-<li>Automatically reduces backup flow in case of excessive network load.</li>
+<li>Réduction automatique des flux de sauvegarde en cas de charge réseau excessive.</li>
 </ul>
-
 <hr>
-
 <h2>🚀 Installation</h2>
-
-<h3>📌 Prerequisites</h3>
+<h3>📌 Prérequis</h3>
 <ul>
 <li><strong>.NET 8.0</strong></li>
 <li><strong>Visual Studio 2022</strong></li>
-<li><strong>GitHub</strong> (for version control)</li>
+<li><strong>GitHub</strong> (gestion des versions)</li>
 </ul>
-
-<h3>🔧 Installation Steps</h3>
+<h3>🔧 Étapes d’installation</h3>
 <ol>
-<li><strong>Clone the project</strong>
-<pre><code class="language-sh">git clone https://github.com/theoplzr/EasySave.git</code></pre>
+<li><strong>Cloner le projet</strong>
+<pre><code class="language-sh">git clone https://github.com/theoplzr/EasySave.git
+</code></pre>
 </li>
-
-<li><strong>Navigate to the project directory</strong>
-<pre><code class="language-sh">cd EasySave.GUI</code></pre>
+<li><strong>Accéder au répertoire du projet (avec interface GUI)</strong>
+<pre><code class="language-sh">cd EasySave.GUI
+</code></pre>
 </li>
-
-<li><strong>Restore dependencies</strong>
-<pre><code class="language-sh">dotnet restore</code></pre>
+<li><strong>Restaurer les dépendances</strong>
+<pre><code class="language-sh">dotnet restore
+</code></pre>
 </li>
-
-<li><strong>Build the application</strong>
-<pre><code class="language-sh">dotnet build</code></pre>
+<li><strong>Compiler l’application</strong>
+<pre><code class="language-sh">dotnet build
+</code></pre>
 </li>
-
-<li><strong>Run EasySave</strong>
-<pre><code class="language-sh">dotnet run</code></pre>
+<li><strong>Exécuter EasySave</strong>
+<pre><code class="language-sh">dotnet run
+</code></pre>
 </li>
 </ol>
-
 <hr>
+<h2>📂 Fichiers Importants</h2>
 
-<h2>📂 Important Files</h2>
-
-📄 File | 📌 Description
+📄 Fichier | 📌 Description
 -- | --
-EasySave.GUI/ | Graphical interface based on Avalonia
-EasySave.Server/ | Backup management server
-EasySave.Client/ | Remote client for monitoring and control
-appsettings.json | Application configuration file
-Logs/ | Folder containing operation logs
+EasySave.GUI/ | Interface graphique basée sur Avalonia
+EasySave.Server/ | Serveur de gestion des sauvegardes
+EasySave.Client/ | Client distant permettant le suivi et la gestion
+appsettings.json | Fichier de configuration de l’application
+Logs/ | Dossier contenant les logs des opérations
+
 
 <hr>
-
-<h2>🚀 Upcoming Features</h2>
+<h2>🚀 Prochaines Évolutions</h2>
 <ul>
-<li>📊 Performance improvements for file encryption.</li>
-<li>🌐 Integration of a REST API for remote management.</li>
-<li>⚡ Optimization of multi-threading for file transfers.</li>
+<li>📊 Amélioration des performances du cryptage des fichiers.</li>
+<li>🌐 Intégration d'une API REST pour gestion distante.</li>
+<li>⚡ Optimisation du multi-threading pour le transfert des fichiers.</li>
 </ul>
-
 <hr>
-
-<h2>🛠️ Developed by</h2>
-
+<h2>🛠️ Développé par</h2>
 <table>
 <thead>
     <tr>
       <th scope="col">Avatar</th>
       <th scope="col">Username</th>
-      <th scope="col">Last Name</th>
-      <th scope="col">First Name</th>
+      <th scope="col">Last name</th>
+      <th scope="col">First name</th>
     </tr>
   </thead>
   <tbody>
@@ -129,13 +114,11 @@ Logs/ | Folder containing operation logs
       <td>Mourot</td>
       <td>Axel</td>
     </tr>
+
   </tbody>
 </table>
-
 <hr>
-
-<p>EasySave - 2024</p>
-
+<p>EasySave de ProSoft - 2024</p>
 <!-- Language switch -->
 <p>
   📚 <a href="wiki_fr.html">🇫🇷 Read in French</a> | <a href="wiki_en.html">🇬🇧 Read in English</a>
